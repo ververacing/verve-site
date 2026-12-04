@@ -11,5 +11,12 @@
  "installs": 151,
  "csp_builds": 23,
  "reports": 10773,
- "overtake_as_of": "2026-10-24"
+ "overtake_as_of": "2026-10-24",
+ "live_snapshot": {
+  "laps": 124111,
+  "cars": 5538,
+  "tracks": 2024,
+  "player_reports": 23822,
+  "as_of": "2026-12-04"
+ }
 }
