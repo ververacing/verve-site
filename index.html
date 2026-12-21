@@ -99,6 +99,18 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:48px 0 0}
 .turn .after li{color:var(--ink)}
 @media (max-width:760px){.turn{grid-template-columns:1fr}.turn .before{border-right:0;border-bottom:2px solid var(--ink)}}
 
+/* what racers say: real OverTake review lines, verbatim, no names */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.quote{background:var(--ground);padding:22px 24px;margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.quote blockquote{margin:0;font-size:18px;line-height:1.45;color:var(--ink)}
+.quote blockquote::before{content:"\201C";display:block;font-family:var(--display);font-size:48px;line-height:.6;color:var(--accent);margin-bottom:6px}
+.quote.wide{grid-column:span 2}
+.quote.wide blockquote{font-size:21px}
+.quote figcaption{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.quote figcaption .stars{color:var(--accent);letter-spacing:.05em;margin-right:8px}
+@media (max-width:860px){.quotes{grid-template-columns:1fr 1fr}.quote.wide{grid-column:span 2}}
+@media (max-width:560px){.quotes{grid-template-columns:1fr}.quote.wide{grid-column:auto}}
+
 /* features */
 .feats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .feat{background:var(--ground);padding:24px}
@@ -153,6 +165,7 @@ footer a:hover{border-color:var(--accent)}
   <a class="brand" href="#top"><b>Verve</b><i>Assetto Corsa</i></a>
   <nav>
     <a href="#change">What changes</a>
+    <a href="#reviews">Reviews</a>
     <a href="#features">Features</a>
     <a href="#proof">Proof</a>
     <a href="#install">Install</a>
@@ -217,6 +230,44 @@ footer a:hover{border-color:var(--accent)}
     </div>
   </div>
   <p class="kofi-inline">It's free and I'm not planning a paid version. If you feel like throwing a few bucks at it, <a href="https://ko-fi.com/ververacing" rel="noopener">there's a Ko-fi</a>.</p>
+</section>
+
+<section id="reviews">
+  <div class="sechead">
+    <h2>What racers say</h2>
+    <p>Lines from reviews on OverTake, word for word.</p>
+  </div>
+  <div class="quotes">
+    <figure class="quote wide">
+      <blockquote>It completely transforms Assetto Corsa from a hot-lapping simulator into a genuinely engaging single-player racing experience.</blockquote>
+      <figcaption><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>OverTake review</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>For the first time, the AI actually feels like a human!</blockquote>
+      <figcaption><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>OverTake review</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>The AI racing is excellent and creates close, believable battles.</blockquote>
+      <figcaption><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>OverTake review</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>&hellip;it gave the game another life.</blockquote>
+      <figcaption><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>OverTake review</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>Since I only do offline racing, this really transforms the experience!</blockquote>
+      <figcaption><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>OverTake review</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>Fantastic mod! Was finally able to have a proper race in some GT500s round Suzuka.</blockquote>
+      <figcaption><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>OverTake review</figcaption>
+    </figure>
+    <figure class="quote wide">
+      <blockquote>Leaving space going side by side. I love it. Vanilla just drives in a queue and sends it with no awareness taking you out.</blockquote>
+      <figcaption><span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>OverTake review</figcaption>
+    </figure>
+  </div>
+  <p class="kofi-inline">Every review, the critical ones included, is <a href="https://www.overtake.gg/downloads/verve-racing.86761/reviews" rel="noopener">on OverTake</a>.</p>
 </section>
 
 <section id="features">
